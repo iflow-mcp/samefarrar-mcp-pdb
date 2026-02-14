@@ -1,5 +1,5 @@
 [project]
-name = "mcp-pdb"
+name = "iflow-mcp_samefarrar-mcp-pdb"
 version = "0.5.0"
 description = "MCP to use the python debugger, inspired by debug-gym"
 readme = "README.md"
@@ -25,5 +25,11 @@ dev = ["pytest>=8.0.0"]
 testpaths = ["tests"]
 
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
